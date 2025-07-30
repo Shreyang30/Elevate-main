@@ -45,7 +45,7 @@ This project was developed as part of the **Hackathon** for the theme of **Smart
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/srijanpathak03/Elevate.git
+   git clone https://github.com/Shreyang30/Elevate.git
    cd Elevate
 
 2. **Install dependencies**
